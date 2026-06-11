@@ -11,7 +11,7 @@
     "@commitlint/cli": "20.4.1",
     "@commitlint/config-conventional": "20.4.1",
     "commitizen": "4.3.1",
-    "concurrently": "9.2.1",
+    "concurrently": "10.0.3",
     "cz-conventional-changelog": "3.3.0"
   },
   "config": {
